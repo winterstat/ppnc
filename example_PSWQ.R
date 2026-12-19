@@ -81,7 +81,7 @@ fitin_method <- bcfa(model3, data = y_in,
                      bcontrol = list(cores = 3))
 
 # Run ppnc function ----
-nc_pswq <- ppnc(x_in, x_out, x_val, 
+nc_pswq <- ppnc(y_in, y_out, y_val, 
                 fitval = list('1F' = fitval_one, '2F' = fitval_two, 'RC' = fitval_method),
                 fitin = list('1F' = fitin_one, '2F' = fitin_two, 'RC' = fitin_method),
                 thin = 5, nrep = 1000, seed = 42)
